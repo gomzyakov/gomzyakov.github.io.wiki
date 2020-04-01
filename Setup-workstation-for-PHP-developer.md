@@ -155,6 +155,11 @@ $ sudo apt install snapd
 ```
 sudo snap install insomnia
 ```
+To run:
+
+```
+snap run insomnia
+```
 
 ### Postman (deprecated)
 
