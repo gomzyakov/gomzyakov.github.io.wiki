@@ -141,7 +141,22 @@ nvm use node
 Now using node v8.2.0 (npm v5.3.0)
 Now that Node.js and npm are installed, test them by typing node -v and npm -v.
 
-### Postman
+### Snap 
+
+https://snapcraft.io/
+
+```bash
+$ sudo apt update
+$ sudo apt install snapd
+```
+
+### Insomnia
+
+```
+sudo snap install insomnia
+```
+
+### Postman (deprecated)
 
 ```
 snap install postman
