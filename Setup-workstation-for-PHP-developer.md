@@ -122,6 +122,8 @@ curl -fsSL get.docker.com | sudo sh
 sudo usermod -aG docker gomzyakov
 ```
 
+Инструкция по установке `docker-compose`: https://docs.docker.com/compose/install/#install-compose
+
 ### PhpStorm
 
 Download Toolbox from https://www.jetbrains.com/toolbox-app/
