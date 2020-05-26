@@ -113,6 +113,15 @@ And set:
 USER=``
 ```
 
+### Docker
+
+Считаем, что пользователь имеет логин `gomzyakov`:
+
+```
+curl -fsSL get.docker.com | sudo sh
+sudo usermod -aG docker gomzyakov
+```
+
 ### PhpStorm
 
 Download Toolbox from https://www.jetbrains.com/toolbox-app/
