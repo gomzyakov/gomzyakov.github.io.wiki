@@ -8,6 +8,17 @@
 - Download Chrome from here https://www.google.com/intl/en_us/chrome/
 - Install by `Ubuntu Software` app (just duuble-click)
 
+
+### Dropbox
+
+https://www.dropbox.com/install-linux
+
+### KeePassXC
+
+```
+sudo apt install keepassxc
+```
+
 ### From Ubuntu Software
 
 - VLC
@@ -59,7 +70,7 @@ git -v
 ### PHP
 
 ```sh
-sudo apt install php7.3-cli
+sudo apt install php7.4-cli
 ```
 
 После редактирования ___
@@ -101,16 +112,6 @@ And set:
 
 ```
 USER=``
-```
-
-### Dropbox
-
-https://www.dropbox.com/install-linux
-
-### KeePassXC
-
-```
-sudo apt install keepassxc
 ```
 
 ### PhpStorm
