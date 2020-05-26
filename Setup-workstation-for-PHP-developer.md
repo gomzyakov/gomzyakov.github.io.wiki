@@ -1,13 +1,12 @@
-### Ubuntu 19.10
+### Ubuntu 20.04
 
 - Скачиваем iso-образ Ubuntu (https://ubuntu.com/download/desktop);
-- С помощью стандартной программы Startup Disk Creator создаем загрузочную флешку;
+- С помощью стандартной программы `Disks` создаем загрузочную флешку;
 
 ### Chrome
 
 - Download Chrome from here https://www.google.com/intl/en_us/chrome/
 - Install by `Ubuntu Software` app (just duuble-click)
-
 
 ### Dropbox
 
@@ -142,27 +141,7 @@ nvm use node
 Now using node v8.2.0 (npm v5.3.0)
 Now that Node.js and npm are installed, test them by typing node -v and npm -v.
 
-### Snap 
-
-https://snapcraft.io/
-
-```bash
-$ sudo apt update
-$ sudo apt install snapd
-```
-
-### Insomnia
-
-```
-sudo snap install insomnia
-```
-To run:
-
-```
-snap run insomnia
-```
-
-### Postman (deprecated)
+### Postman
 
 ```
 snap install postman
